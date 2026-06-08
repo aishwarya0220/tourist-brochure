@@ -1,0 +1,102 @@
+body {
+    font-family: "Lato", sans-serif;
+    margin: 0px;
+
+}
+
+.hero {
+    background: url("mumbai.jpg");
+    height: 400px;
+    width: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero1 {
+    border: 2px lightblue solid;
+    background: rgb(117, 117, 212);
+    padding: 3px 7px 3px 7px;
+}
+
+.hero2 {
+    border: 2px lightblue solid;
+    background: rgb(117, 117, 212);
+    padding: 3px 7px 3px 7px;
+}
+
+.suggestions {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.activities {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.sgnp-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+    
+}
+
+.s1 {
+    width: 150px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.aquarium-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+}
+
+.s2 {
+    width: 150px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.hajiali-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+}
+
+.s3 {
+    width: 150px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.the-guide {
+    display: flex;
+    width: 600px;
+    background: rgb(139, 219, 219);
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 80px;
+    margin-top: 60px;
+    border-radius: 15px;
+}
+
+.busimg {
+    width: 200px;
+    height: 200px;
+    margin: 17px 0 17px 17px ;
+    border-radius: 20px;
+}
